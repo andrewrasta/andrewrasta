@@ -3,13 +3,13 @@
 Open-source **M-Vave FM-1** custom firmwares ported to the **M-Vave SMK-37 Pro, SMK-37 Elite & MKE-P37** with full flash-guard protection (`trimdat`, BTIF, stock USR, `key_mac`), velocity keybed, 16 RGB pads, faders, encoders, and pitch/mod wheels.
 
 ### Live Web Tools
-- **🎹 [SMK-37 Firmware Hub](https://andrewrasta.github.io/smk37/)** — One-click WebMIDI installer for all **39 live firmwares**, SMK-37 Radar feed, Tools directory & FAQ
+- **🎹 [SMK-37 Firmware Hub](https://andrewrasta.github.io/smk37/)** — One-click WebMIDI installer for all **42 live firmwares**, SMK-37 Radar feed, Tools directory & FAQ
 - **🛡 [In-Browser Hardware Checker](https://andrewrasta.github.io/smk37/#checker)** — Verify `.fwsc` CRCs, SMK-37 vs FM-1 calibration safety, live WASM CPU boot & `.elf` 4-byte SRAM alignment before flashing
-- **▶ [SMK-37 Browser Simulator](https://andrewrasta.github.io/fm1-emu/smk37/)** — Try all 39 ports live in your browser with WebAssembly audio & controls
+- **▶ [SMK-37 Browser Simulator](https://andrewrasta.github.io/fm1-emu/smk37/)** — Try all 42 ports live in your browser with WebAssembly audio & controls
 
 ---
 
-### Ported Firmwares (39 Live)
+### Ported Firmwares (42 Live)
 
 | Firmware | Version | Category | Upstream Author | Port Repo & Release |
 |---|---|---|---|---|
@@ -52,6 +52,9 @@ Open-source **M-Vave FM-1** custom firmwares ported to the **M-Vave SMK-37 Pro, 
 | **KLINGKLANG (fm1-dock)** *(HW Tested)* | `1.1.1` | synth | [@joakimeriksson](https://github.com/joakimeriksson/fm1-klingklang) | [Repo]() · [Release](https://github.com/joakimeriksson/fm1-dock/releases/tag/v1.1.1) |
 | **fm1-dock** *(HW Tested)* | `1.1.1` | synth | [@joakimeriksson](https://github.com/joakimeriksson/fm1-dock) | [Repo]() · [Release](https://github.com/joakimeriksson/fm1-dock/releases/tag/v1.1.1) |
 | **ESPER** | `1.0` | groovebox | [@Esper-Doll](https://github.com/Esper-Doll/esper) | [Repo]() · [Release](https://github.com/Esper-Doll/esper) |
+| **FMel-1 (Mellotron)** *(HW Tested)* | `1.0` | synth | [@genkigenki](https://github.com/genkigenki/fmel-1) | [Repo]() · [Release](https://github.com/genkigenki/fmel-1/tree/smk37) |
+| **Melodee** *(HW Tested)* | `1.3.6` | groovebox | [@genkigenki](https://github.com/genkigenki/melodee) | [Repo]() · [Release](https://github.com/genkigenki/melodee/tree/smk37) |
+| **fm1-dock Digital** *(HW Tested)* | `1.1.1` | synth | [@joakimeriksson](https://github.com/joakimeriksson/fm1-dock) | [Repo]() · [Release](https://github.com/joakimeriksson/fm1-dock/releases/tag/v1.1.1) |
 
 ---
 
