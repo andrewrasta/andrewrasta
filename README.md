@@ -3,13 +3,13 @@
 Open-source **M-Vave FM-1** custom firmwares ported to the **M-Vave SMK-37 Pro, SMK-37 Elite & MKE-P37** with full flash-guard protection (`trimdat`, BTIF, stock USR, `key_mac`), velocity keybed, 16 RGB pads, faders, encoders, and pitch/mod wheels.
 
 ### Live Web Tools
-- **🎹 [SMK-37 Firmware Hub](https://andrewrasta.github.io/smk37/)** — One-click WebMIDI installer for all **35 live firmwares**, SMK-37 Radar feed, Tools directory & FAQ
+- **🎹 [SMK-37 Firmware Hub](https://andrewrasta.github.io/smk37/)** — One-click WebMIDI installer for all **39 live firmwares**, SMK-37 Radar feed, Tools directory & FAQ
 - **🛡 [In-Browser Hardware Checker](https://andrewrasta.github.io/smk37/#checker)** — Verify `.fwsc` CRCs, SMK-37 vs FM-1 calibration safety, live WASM CPU boot & `.elf` 4-byte SRAM alignment before flashing
-- **▶ [SMK-37 Browser Simulator](https://andrewrasta.github.io/fm1-emu/smk37/)** — Try all 35 ports live in your browser with WebAssembly audio & controls
+- **▶ [SMK-37 Browser Simulator](https://andrewrasta.github.io/fm1-emu/smk37/)** — Try all 39 ports live in your browser with WebAssembly audio & controls
 
 ---
 
-### Ported Firmwares (35 Live)
+### Ported Firmwares (39 Live)
 
 | Firmware | Version | Category | Upstream Author | Port Repo & Release |
 |---|---|---|---|---|
@@ -48,6 +48,10 @@ Open-source **M-Vave FM-1** custom firmwares ported to the **M-Vave SMK-37 Pro, 
 | **Speak37** *(HW Tested)* | `1.0` | synth | [@genkigenki](https://github.com/genkigenki/Speak37) | [Repo]() · [Release](https://github.com/genkigenki/Speak37/releases/tag/v1.0) |
 | **Polly** *(HW Tested)* | `0.4.1` | groovebox | [@genkigenki](https://github.com/genkigenki/fm1-polly) | [Repo]() · [Release](https://github.com/genkigenki/fm1-polly/releases/tag/smk37-v0.4.1) |
 | **AISLING** | `1.8.2` | synth | [@stephencummins](https://github.com/stephencummins/smk37-aisling) | [Repo]() · [Release](https://github.com/stephencummins/smk37-aisling/releases/tag/v1.8.2) |
+| **JamesOS-K** *(HW Tested)* | `1.0.1` | groovebox | [@aarongrando](https://github.com/aarongrando/JamesOS) | [Repo]() · [Release](https://github.com/aarongrando/JamesOS/releases/tag/v1.0.1) |
+| **KLINGKLANG (fm1-dock)** *(HW Tested)* | `1.1.1` | synth | [@joakimeriksson](https://github.com/joakimeriksson/fm1-klingklang) | [Repo]() · [Release](https://github.com/joakimeriksson/fm1-dock/releases/tag/v1.1.1) |
+| **fm1-dock** *(HW Tested)* | `1.1.1` | synth | [@joakimeriksson](https://github.com/joakimeriksson/fm1-dock) | [Repo]() · [Release](https://github.com/joakimeriksson/fm1-dock/releases/tag/v1.1.1) |
+| **ESPER** | `1.0` | groovebox | [@Esper-Doll](https://github.com/Esper-Doll/esper) | [Repo]() · [Release](https://github.com/Esper-Doll/esper) |
 
 ---
 
