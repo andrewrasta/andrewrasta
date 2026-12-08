@@ -3,20 +3,20 @@
 Open-source **M-Vave FM-1** custom firmwares ported to the **M-Vave SMK-37 Pro, SMK-37 Elite & MKE-P37** with full flash-guard protection (`trimdat`, BTIF, stock USR, `key_mac`), velocity keybed, 16 RGB pads, faders, encoders, and pitch/mod wheels.
 
 ### Live Web Tools
-- **🎹 [SMK-37 Firmware Hub](https://andrewrasta.github.io/smk37/)** — One-click WebMIDI installer for all **26 live firmwares**, SMK-37 Radar feed, Tools directory & FAQ
+- **🎹 [SMK-37 Firmware Hub](https://andrewrasta.github.io/smk37/)** — One-click WebMIDI installer for all **27 live firmwares**, SMK-37 Radar feed, Tools directory & FAQ
 - **🛡 [In-Browser Hardware Checker](https://andrewrasta.github.io/smk37/#checker)** — Verify `.fwsc` CRCs, SMK-37 vs FM-1 calibration safety, live WASM CPU boot & `.elf` 4-byte SRAM alignment before flashing
-- **▶ [SMK-37 Browser Simulator](https://andrewrasta.github.io/fm1-emu/smk37/)** — Try all 26 ports live in your browser with WebAssembly audio & controls
+- **▶ [SMK-37 Browser Simulator](https://andrewrasta.github.io/fm1-emu/smk37/)** — Try all 27 ports live in your browser with WebAssembly audio & controls
 
 ---
 
-### Ported Firmwares (26 Live)
+### Ported Firmwares (27 Live)
 
 | Firmware | Version | Category | Upstream Author | Port Repo & Release |
 |---|---|---|---|---|
 | **JIANT FM (Full Flash)** *(HW Tested)* | `v0.9.18` | groovebox | [@juanjiant-bit](https://github.com/juanjiant-bit/JIANT) | [Repo](https://github.com/andrewrasta/JIANT) · [Release](https://github.com/andrewrasta/JIANT/releases/tag/v0.9.18-smk37.1) |
 | **JIANT FM BIO (RAM-Only)** *(HW Tested)* | `V10.8.96` | groovebox | [@juanjiant-bit](https://github.com/juanjiant-bit/JIANT) | [Repo](https://github.com/andrewrasta/JIANT/tree/smk37-v10) · [Release](https://github.com/andrewrasta/JIANT/releases/tag/V10.8.96-smk37.1) |
 | **Clipper** | `1.3.1` | groovebox | [@isod89](https://github.com/isod89/clipper-fm1) | [Repo](https://github.com/andrewrasta/clipper-fm1) · [Release](https://github.com/andrewrasta/clipper-fm1/releases/tag/v1.3.1-smk37.1) |
-| **LOOM-8** | `0.14` | groovebox | [@charlesvestal](https://github.com/charlesvestal/fm1-loom) | [Repo](https://github.com/andrewrasta/fm1-loom) · [Release](https://github.com/andrewrasta/fm1-loom/releases/tag/v0.14-smk37.1) |
+| **LOOM-8** | `0.25` | groovebox | [@charlesvestal](https://github.com/charlesvestal/fm1-loom) | [Repo](https://github.com/andrewrasta/fm1-loom) · [Release](https://github.com/andrewrasta/fm1-loom/releases/tag/v0.25-smk37.1) |
 | **GR!MM** | `3.0` | synth | [@GRiMMBIENT](https://github.com/GRiMMBIENT/grimm) | [Repo](https://github.com/andrewrasta/grimm) · [Release](https://github.com/andrewrasta/grimm/releases/tag/v3.0-smk37.1) |
 | **Hortator** | `1.0.1` | drums | [@DeadActive](https://github.com/DeadActive/hortator) | [Repo](https://github.com/andrewrasta/hortator) · [Release](https://github.com/andrewrasta/hortator/releases/tag/drum-v1.0.1-smk37.1) |
 | **sloopDX** | `4.0.2` | groovebox | [@zvenson](https://github.com/zvenson/dxsloop) | [Repo](https://github.com/andrewrasta/dxsloop) · [Release](https://github.com/andrewrasta/dxsloop/releases/tag/v4.0.2-smk37.1) |
@@ -35,10 +35,11 @@ Open-source **M-Vave FM-1** custom firmwares ported to the **M-Vave SMK-37 Pro, 
 | **MIN-1** | `0.2.2` | synth | [@Reytian](https://github.com/Reytian/fm1-min1) | [Repo](https://github.com/andrewrasta/fm1-min1) · [Release](https://github.com/andrewrasta/fm1-min1/releases/tag/v0.2.2-smk37.1) |
 | **BOP-1** | `1.0.0` | synth | [@devrvega](https://github.com/devrvega/BOP-1) | [Repo](https://github.com/andrewrasta/BOP-1) · [Release](https://github.com/andrewrasta/BOP-1/releases/tag/v1.0.0-smk37.1) |
 | **NOIZ DEMONS** | `1.0` | groovebox | [@SPIKE-the-Percussionist](https://github.com/SPIKE-the-Percussionist/noiz_demons) | [Repo](https://github.com/andrewrasta/noiz_demons) · [Release](https://github.com/andrewrasta/noiz_demons/releases/tag/v1.0-smk37.1) |
-| **analogBEAST** | `2.0.0-rc2` | synth | [@dzwerg](https://github.com/dzwerg/analogBEAST) | [Repo](https://github.com/andrewrasta/analogBEAST) · [Release](https://github.com/andrewrasta/analogBEAST/releases/tag/v2.0.0-rc2-smk37.1) |
+| **analogBEAST** *(HW Tested)* | `2.0.0-rc2` | synth | [@dzwerg](https://github.com/dzwerg/analogBEAST) | [Repo](https://github.com/andrewrasta/analogBEAST) · [Release](https://github.com/andrewrasta/analogBEAST/releases/tag/v2.0.0-rc2-smk37.1) |
 | **Gnomad** | `1.0.0-r12` | groovebox | [@kpalaniuk](https://github.com/kpalaniuk/gnomad-firmware) | [Repo](https://github.com/andrewrasta/gnomad-firmware) · [Release](https://github.com/andrewrasta/gnomad-firmware/releases/tag/v1.0.0-r12-smk37.1) |
-| **FM1-CHORD** | `1.0` | synth | [@math0ne](https://github.com/math0ne/fm1-chord) | [Repo](https://github.com/andrewrasta/fm1-chord) · [Release](https://github.com/andrewrasta/fm1-chord/releases/tag/v1.0-smk37.1) |
+| **FM1-CHORD** *(HW Tested)* | `1.0` | synth | [@math0ne](https://github.com/math0ne/fm1-chord) | [Repo](https://github.com/andrewrasta/fm1-chord) · [Release](https://github.com/andrewrasta/fm1-chord/releases/tag/v1.0-smk37.1) |
 | **SPAMPY** | `1.2-r080` | groovebox | [@Spampy-Droid](https://github.com/Spampy-Droid/SPAMPY-0.0-r949) | [Repo](https://github.com/andrewrasta/SPAMPY-0.0-r949) · [Release](https://github.com/andrewrasta/SPAMPY-0.0-r949/releases/tag/v1.2-r080-smk37.1) |
+| **handy-1 (h1)** | `0.4.0` | synth | [@jakehandy](https://github.com/jakehandy/h1) | [Repo](https://github.com/andrewrasta/h1) · [Release](https://github.com/andrewrasta/h1/releases/tag/v0.4.0-smk37.1) |
 
 ---
 
